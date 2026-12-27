@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제9회 건양사이버대학교 혁신 교육 웨비나</title>
+<meta name="claude:search" content="건양사이버대학교 AI 혁신 교육 웨비나 참여 페이지. 이름과 소속을 적고 입장해 유튜브 생방송과 실시간 채팅을 함께 보고, 옆에서 발표 요약을 읽는다. 참가 신청과 만족도 조사로 가는 단추가 있다. 남색 바탕의 온라인 행사 시청실.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;--deep:#17124a;--indigo:#2b2480;--violet:#5b4bd6;--cyan:#5fdcec;--pink:#f0b4e6;--ink:#1b1740;--soft:#5d5985;--line:#dcd9ef;--wash:#f3f1fb}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--deep);color:#fff;font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.light :focus-visible{outline-color:var(--violet)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border:0;border-radius:10px;background:var(--violet);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#4a3bc2}.btn:disabled{background:#9a94c4;cursor:default}
+.note{font-size:14px;color:var(--soft)}
+.foot{display:flex;justify-content:center;padding:12px 16px}.foot img{height:26px;width:auto;display:block}
+.strip{background:var(--pink);color:var(--deep);font-size:14px;font-weight:600;text-align:center;padding:6px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="strip" id="strip" hidden>시험용 화면입니다. 입력한 정보는 저장되지 않습니다.</div>
+
+<style>
+#gate{position:relative;min-height:100dvh;display:flex;flex-direction:column;background:var(--indigo);overflow:hidden}
+#gate>svg{position:absolute;inset:0;width:100%;height:100%}
+.gin{position:relative;flex:1;width:min(1200px,100%);margin:auto;padding:40px 24px 24px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:56px;align-items:center}
+.gin h1{font-size:clamp(38px,5.4vw,68px);font-weight:900;letter-spacing:-.035em;line-height:1.12;margin:12px 0 20px}
+.when{font-size:clamp(18px,2vw,23px);font-weight:700}
+.count{margin-top:6px;color:var(--cyan);font-weight:600}
+.cast{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:14px;max-width:560px}
+.cast li{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center}
+.cast img{width:64px;height:64px;border-radius:14px;display:block}
+.cast b{font-size:17px}.cast span{color:#cfcaf5;font-size:14px;margin-left:6px}.cast p{line-height:1.45}
+.card{background:#fff;color:var(--ink);border-radius:20px;padding:28px}
+.card h2{font-size:24px;font-weight:800}
+.card label.f{display:block;font-weight:600;font-size:15px;margin-top:14px}
+.card input[type=text]{width:100%;height:48px;margin-top:4px;padding:0 14px;border:1.5px solid #b9b4dc;border-radius:10px;background:#fff}
+.ok{display:flex;gap:10px;margin:16px 0 4px;font-size:15px;font-weight:600}.ok input{width:22px;height:22px;flex:none;accent-color:var(--violet)}
+.card details{font-size:14px;color:var(--soft);margin:0 0 16px 32px}.card summary{cursor:pointer;padding:4px 0}
+.reg{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--line)}.reg .btn{flex:none;background:var(--cyan);color:var(--deep)}.reg .btn:not([href]){background:var(--line);color:var(--soft)}
+#form .btn{width:100%;min-height:52px;font-size:17px}
+.err{color:#b3123f;font-size:14px;font-weight:600;min-height:22px;margin-top:8px}
+@media(max-width:860px){.gin{grid-template-columns:1fr;gap:28px;padding-top:28px}.cast{margin-top:22px}.card{padding:22px 18px}}
+</style>
+<main id="gate">
+  <svg id="sky" aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1440 900"></svg>
+  <div class="gin">
+    <section>
+      <p class="when" style="font-weight:600">제9회 건양사이버대학교 혁신 교육 웨비나</p>
+      <h1>AI는 교육을<br>어떻게 바꾸는가?</h1>
+      <p class="when">2027. 1. 13.(수) 14:00~16:00 유튜브 생방송</p>
+      <p class="count" id="count"></p>
+      <ul class="cast" id="cast"></ul>
+    </section>
+    <div class="card light">
+    <section class="reg"><div><h2>참가 신청</h2><p class="note" id="applyN"></p></div><a class="btn" id="apply" target="_blank" rel="noopener">신청하기</a></section>
+    <form id="form" novalidate>
+      <h2>웨비나 입장</h2>
+      <p class="note">신청할 때 적은 이름과 소속을 그대로 적어 주세요.</p>
+      <label class="f" for="fname">이름</label><input type="text" id="fname" autocomplete="name" maxlength="40">
+      <label class="f" for="forg">소속</label><input type="text" id="forg" autocomplete="organization" maxlength="80" placeholder="예: 건양사이버대학교">
+      <label class="ok" for="fok"><input type="checkbox" id="fok"> 개인정보 수집·이용에 동의합니다 (필수)</label>
+      <details><summary>동의 내용 보기</summary>
+        <p>수집 항목: 이름, 소속, 접속 시간<br>이용 목적: 참여 확인, 이수 관리, 행사 결과 정리<br>보유 기간: <span id="keep"></span><br>저장 장소: 구글 시트(Google 서버)<br>동의하지 않으면 이 페이지에 입장할 수 없지만, 유튜브에서 바로 볼 수 있습니다.</p>
+      </details>
+      <button class="btn" id="enter">입장하기</button>
+      <p class="err" id="ferr" role="alert"></p>
+    </form>
+    </div>
+  </div>
+  <div class="foot" style="position:relative"><img src="images/logo.webp" alt="건양사이버대학교"></div>
+</main>
+
+<style>
+#room{height:max(100dvh,860px);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.strip:not([hidden])~#room{height:max(calc(100dvh - 35px),860px)}
+.bar{display:flex;align-items:center;gap:16px;padding:10px 20px;min-height:64px}
+.bar h2{font-size:20px;font-weight:800;letter-spacing:-.02em}.bar .st{font-size:14px;color:var(--cyan);font-weight:600}
+.bar .sp{flex:1}.bar .me{font-size:14px;color:#cfcaf5}
+.bar .out{flex:none;min-height:44px;padding:0 12px;border:1px solid #7d73e0;border-radius:10px;background:none;font-size:15px;font-weight:600}.bar .out:hover{background:var(--violet)}.bar .btn{flex:none;background:#fff;color:var(--indigo)}.bar .btn:hover{background:var(--cyan)}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(360px,1fr);gap:16px;padding:0 20px}
+.left{display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px;min-height:0}
+.video{position:relative;aspect-ratio:16/9;max-height:54vh;width:100%;margin:auto;background:#0c092b;border-radius:14px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hold{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:20px;background:var(--indigo)}
+.hold b{font-size:clamp(20px,2.6vw,32px);font-weight:900;letter-spacing:-.03em;line-height:1.2}
+.hold p{color:#d9d5f8;font-size:15px}
+.chat{display:grid;grid-template-rows:auto minmax(0,1fr);background:var(--indigo);border-radius:14px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:12px;padding:4px 16px}.ch h3{font-size:17px;font-weight:800}.ch span{font-size:14px;color:#cfcaf5;flex:1}
+.ch a{font-size:14px;font-weight:600;padding:10px 0}
+.live{position:relative;min-height:0;background:#0f0f0f}.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.live .hold p{max-width:34em}.live .hold .btn{background:var(--cyan);color:var(--deep)}
+.sum>h3{font-size:19px;font-weight:800;padding:14px 20px 4px}
+.sum{background:#fff;color:var(--ink);border-radius:14px;display:grid;grid-template-rows:auto auto minmax(0,1fr);overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.tabs button{border:0;background:none;min-height:50px;padding:4px;font-weight:600;font-size:15px;color:var(--soft);border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{color:var(--indigo);font-weight:800;border-color:var(--violet)}
+.body{overflow-y:auto;padding:20px;overscroll-behavior:contain}
+.sp1{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center}.sp1 img{width:72px;height:72px;border-radius:14px;display:block}
+.sp1 h3{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:18px;font-weight:700;line-height:1.5;margin:18px 0;color:var(--indigo)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 8px;padding:0;list-style:none}
+.steps li{padding:12px 10px;border-radius:10px;background:#e4e0fa;font-size:14px;line-height:1.45}
+.steps li:nth-child(2){background:#c3baf5}.steps li:nth-child(3){background:var(--indigo);color:#fff}
+.steps b{display:block;font-size:15px}.steps i{font-style:normal;display:block;margin:4px 0;font-weight:700}
+.pt{padding:16px 0;border-top:1px solid var(--line);scroll-margin:10px}.pt h4{margin:0 0 4px;font-size:17px;line-height:1.35}
+.pt p{font-size:16px}.pt .row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:8px}
+.pg{font-size:13px;color:var(--soft)}
+
+.sort{display:grid;gap:4px;margin-top:8px}.sort div{padding:10px 12px;border-radius:9px;font-size:15px;line-height:1.45;background:#e2f8fb}.sort div:nth-child(2){background:#e4e0fa}.sort div:nth-child(3){background:#f9e1f4}.sort b{display:block}
+.pt ol{margin:6px 0 0;padding-left:22px;font-weight:600}
+.wait{margin-top:20px;padding:18px;border-radius:12px;background:var(--wash)}
+.swap{display:none}
+@media(max-width:900px){
+ #room,.strip:not([hidden])~#room{height:auto;min-height:100dvh;display:block}
+ .bar{padding:8px 14px;gap:8px}.bar .btn,.bar .out{padding:0 10px;font-size:14px}.bar .me{display:none}.bar h2{font-size:16px}
+ .cols,.left{display:block;padding:0}
+ .video{border-radius:0;position:sticky;top:0;z-index:3;max-height:none}
+ .swap{display:grid;grid-template-columns:1fr 1fr;background:var(--indigo)}
+ .swap button{border:0;background:none;min-height:50px;font-weight:700;border-bottom:3px solid transparent}.swap button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}
+ .chat,.sum{border-radius:0;display:block;overflow:visible}
+.body{overflow:visible;padding:18px 16px}
+ .live{min-height:300px}.ch span{display:none}.ch h3{flex:1}
+ #room[data-v=sum] .chat,#room[data-v=chat] .sum{display:none}
+}
+</style>
+<main id="room" data-v="sum" hidden>
+  <header class="bar"><div><h2>AI는 교육을 어떻게 바꾸는가?</h2><span class="st" id="state"></span></div><span class="sp"></span><span class="me" id="me"></span><button class="out" id="out" type="button">로그아웃</button><a class="btn" id="survey" target="_blank" rel="noopener">만족도 조사</a></header>
+  <div class="cols">
+    <div class="left">
+      <div class="video" id="video"></div>
+      <div class="swap" id="swap"><button data-v="sum" aria-pressed="true">주요 내용</button><button data-v="chat" aria-pressed="false">실시간 채팅</button></div>
+      <section class="chat" aria-label="실시간 채팅">
+        <div class="ch"><h3>실시간 채팅</h3><span>유튜브에 로그인하면 글을 쓸 수 있습니다</span><a id="pop" target="_blank" rel="noopener">새 창에서 열기</a></div>
+        <div class="live" id="live"></div>
+      </section>
+    </div>
+    <aside class="sum light" aria-label="주요 내용"><h3>주요 내용</h3><div class="tabs" id="tabs" role="tablist"></div><div class="body" id="body" role="tabpanel" tabindex="0"></div></aside>
+  </div>
+  <div class="foot"><img src="images/logo.webp" alt="건양사이버대학교"></div>
+</main>
+
+<script src="content.js"></script>
+<!--PREVIEW-->
+<script>
+{
+const W=window.WEBINAR, PV=window.WEBINAR_PREVIEW, $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const start=new Date(W.start), end=new Date(W.end), S=W.sessions;
+let me=null, cur=2, picked=false, beatT=0;
+if(PV||!W.api)$('strip').hidden=false;
+const store={get(){try{return JSON.parse(localStorage.getItem('kycu-webinar9'))}catch{return null}},set(v){try{localStorage.setItem('kycu-webinar9',JSON.stringify(v))}catch{}}};
+
+/* 포스터의 사선·구슬 배경 */
+{let s='',r=(n=>()=>(n=n*16807%2147483647)/2147483647)(9);
+ for(let i=0;i<46;i++){const x=820+r()*620,y=r()*(x-700)*.8,l=14+r()*30;s+=`<line x1="${x}" y1="${y}" x2="${x+l}" y2="${y-l*.75}" stroke="#5fdcec" stroke-width="7" stroke-linecap="round" opacity="${.15+r()*.45}"/>`}
+ s=`<path d="M560 0C760 260 1080 330 1440 250V0Z" fill="#4a40c8"/><path d="M0 640C260 700 420 900 520 900H0Z" fill="#4a40c8"/>`+s+[[1300,90,40],[1395,250,22],[34,560,34],[1180,840,20]].map(([x,y,q])=>`<circle cx="${x}" cy="${y}" r="${q}" fill="#f0b4e6"/><circle cx="${x-q*.3}" cy="${y-q*.32}" r="${q*.3}" fill="#fff" opacity=".7"/>`).join('');
+ $('sky').innerHTML=s}
+
+$('keep').textContent=W.retention;
+$('cast').innerHTML=S.filter(s=>s.photo).map(s=>`<li><img src="${s.photo}" alt=""><p><b>${esc(s.name)}</b><span>${esc(s.org)}</span><br>${esc(s.title)}</p></li>`).join('');
+if(W.applyUrl)$('apply').href=W.applyUrl;else $('apply').textContent='준비 중';
+$('applyN').textContent=W.applyNote+' 구글 폼으로 받습니다';
+if(W.surveyUrl)$('survey').href=W.surveyUrl; else $('survey').hidden=true;
+
+function tick(){
+  const now=new Date(),d=start-now;let t;
+  if(d>0){const m=Math.ceil(d/6e4),D=Math.floor(m/1440),H=Math.floor(m%1440/60),M=m%60;t='시작까지 '+(D?D+'일 ':'')+(H?H+'시간 ':'')+M+'분'}
+  else if(now<end)t='지금 방송 중입니다'; else t='방송이 끝났습니다. 만족도 조사는 '+W.surveyNote+'입니다';
+  $('count').textContent=$('state').textContent=t;
+  if(!picked&&d<=0&&now<end&&S.every(s=>s.from!=null)){const m=-d/6e4,a=[...S].reverse().find(s=>m>=s.from);if(a&&a.id!==cur)show(a.id)}
+}
+
+/* 요약 */
+const pages=p=>`<span class="pg">발표 자료 ${p.length>1&&p.at(-1)-p[0]===p.length-1?p[0]+'~'+p.at(-1):p.join(', ')}쪽</span>`;
+const pt=(x,inner)=>`<section class="pt" data-p="${x.p.join(' ')}"><h4>${esc(x.h)}</h4>${inner}<div class="row">${pages(x.p)}</div></section>`;
+function show(id){
+  cur=id;const s=S.find(x=>x.id===id);
+  $('tabs').innerHTML=S.map(x=>`<button role="tab" data-s="${x.id}" aria-selected="${x.id===id}">${esc(x.tab)}</button>`).join('');
+  let h='';
+  if(s.talk)h=`<div class="sp1" style="grid-template-columns:1fr"><div><h3>${esc(s.title)}</h3><p class="note">${esc(s.who)}</p></div></div>`+s.talk.map((t,i)=>`<section class="pt" style="margin-top:${i?0:18}px"><p class="note">질문 ${i+1}</p><h4 style="font-size:19px">${esc(t)}</h4></section>`).join('');
+  else{
+    h=`<div class="sp1"><img src="${s.photo}" alt="${esc(s.name)}"><div><h3>${esc(s.title)}</h3><p class="note"><b>${esc(s.name)}</b> ${esc(s.org)}</p></div></div>`;
+    if(!s.ready)h+=`<div class="wait">${s.bio?`<p style="margin-bottom:8px">${esc(s.bio)}</p>`:''}<p class="note">발표 요약은 자료가 준비되는 대로 이 자리에 올라옵니다.</p></div>`;
+    else{
+      h+=`<p class="lead">${esc(s.lead)}</p>`;
+      if(s.stages)h+=`<div data-p="${s.stages.p.join(' ')}"><ol class="steps">${s.stages.rows.map(r=>`<li><b>${esc(r[0])}</b><i>“${esc(r[1])}”</i>${esc(r[2])}<br>남는 것: ${esc(r[3])}</li>`).join('')}</ol><p style="margin-bottom:16px">${pages(s.stages.p)}</p></div>`;
+      h+=(s.points||[]).map(p=>pt(p,`<p>${esc(p.t)}</p>`)).join('');
+      if(s.split)h+=pt(s.split,`<div class="sort">${s.split.cols.map(c=>`<div><b>${esc(c[0])}</b>${esc(c[1])}<br>예: ${esc(c[2])}</div>`).join('')}</div>`);
+      if(s.proposals)h+=pt(s.proposals,`<ol>${s.proposals.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ol>`);
+    }
+  }
+  $('body').innerHTML=h;$('body').scrollTop=0;
+}
+$('tabs').onclick=e=>{const b=e.target.closest('[data-s]');if(b){picked=true;show(+b.dataset.s)}};
+function view(v){$('room').dataset.v=v;document.querySelectorAll('#swap button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))}
+$('swap').onclick=e=>{const v=e.target.dataset.v;if(v)view(v)};
+
+async function post(o,keep){const r=await fetch(W.api,{method:'POST',body:JSON.stringify(o),keepalive:!!keep});return r.json()}
+
+/* 입장과 출석 */
+function enter(){
+  $('gate').hidden=true;$('room').hidden=false;scrollTo(0,0);
+  $('me').textContent=`${me.name} 님`;
+  const y=encodeURIComponent(W.youtubeId);
+  const yt=`https://www.youtube.com/live_chat?v=${y}&dark_theme=1`,watch=`https://youtube.com/live/${y}`,small=matchMedia('(max-width:900px)').matches;
+  $('pop').href=small?watch:yt+'&is_popout=1';if(small)$('pop').textContent='유튜브에서 열기';
+  $('video').innerHTML=PV?`<div class="hold"><b>유튜브 생방송</b><p>게시한 페이지에서는 이 자리에서 바로 재생됩니다</p><a class="btn" href="${watch}" target="_blank" rel="noopener">연결된 영상 열어 보기</a></div>`
+    :`<iframe src="https://www.youtube.com/embed/${y}?rel=0&playsinline=1" title="웨비나 생방송" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  /* 유튜브는 휴대전화 웹에서 채팅창 삽입을 지원하지 않아 링크로 대신합니다 */
+  $('live').innerHTML=PV||small?`<div class="hold"><p>${small?'휴대전화에서는 유튜브에서 채팅에 참여할 수 있습니다':'게시한 페이지에서는 이 자리에 유튜브 실시간 채팅창이 나옵니다'}</p><a class="btn" href="${small?watch:yt+'&is_popout=1'}" target="_blank" rel="noopener">채팅 열기</a></div>`
+    :`<iframe src="${yt}&embed_domain=${encodeURIComponent(location.hostname)}" title="유튜브 실시간 채팅" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  show(cur);
+  if(W.api){clearInterval(beatT);beatT=setInterval(beat,(270+Math.random()*60)*1000)}
+}
+const beat=last=>{if(W.api&&me)post({action:'beat',id:me.id},last===true).catch(()=>{})};
+addEventListener('pagehide',()=>beat(true));
+/* 로그아웃: 마지막 시청 시간을 남기고, 이 기기에 기억된 정보와 입력칸을 비운 뒤 첫 화면으로 */
+$('out').onclick=()=>{
+  beat(true);clearInterval(beatT);me=null;
+  try{localStorage.removeItem('kycu-webinar9')}catch{}
+  $('form').reset();$('ferr').textContent='';$('me').textContent='';
+  $('video').textContent='';$('live').textContent='';picked=false;cur=2;view('sum');
+  $('room').hidden=true;$('gate').hidden=false;scrollTo(0,0);$('fname').focus({preventScroll:true});
+};
+$('form').onsubmit=async e=>{
+  e.preventDefault();const v={name:$('fname').value.trim(),org:$('forg').value.trim()};
+  const bad=!v.name?['이름을 적어 주세요.','fname']:!v.org?['소속을 적어 주세요.','forg']:!$('fok').checked?['개인정보 수집·이용에 동의해 주세요.','fok']:null;
+  $('ferr').textContent=bad?bad[0]:'';if(bad){$(bad[1]).focus();return}
+  if(!W.api){me={...v,id:'preview'};enter();return}
+  $('enter').disabled=true;$('enter').textContent='입장하는 중…';
+  let r;for(let i=0;i<3;i++){try{r=await post({action:'join',consent:true,...v});if(r.ok||r.error==='invalid')break}catch{}await new Promise(z=>setTimeout(z,1000*(i+1)+Math.random()*1000))}
+  $('enter').disabled=false;$('enter').textContent='입장하기';
+  if(r?.ok){me={...v,id:r.id};store.set(v);enter()}else $('ferr').textContent='입장 기록을 남기지 못했습니다. 잠시 뒤 다시 눌러 주세요.';
+};
+const old=!PV&&store.get();if(old){$('fname').value=old.name||'';$('forg').value=old.org||''}
+tick();setInterval(tick,20000);
+const boot=d=>{if(d?.me){me=d.me;cur=d.cur||2;enter()}else if(d?.f)['fname','forg'].forEach((k,i)=>$(k).value=d.f[i]||'');};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({me,cur,f:[$('fname').value,$('forg').value]}));
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
