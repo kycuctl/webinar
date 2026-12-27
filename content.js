@@ -1,7 +1,7 @@
 /* 웨비나 페이지 설정과 요약 내용. 문구와 주소는 이 파일만 고치면 됩니다. */
 window.WEBINAR = {
   // ▼ 배포 후 채워 넣을 값
-  api: "",            // Apps Script 웹 앱 주소 (https://script.google.com/macros/s/…/exec)
+  api: "https://script.google.com/macros/s/AKfycbyrhN8Kw58xKNOFKewmJazsK8P5p_eAKPhnokA7cqtnKLhF3r3klUZ4ISnagELr2iIy/exec",            // Apps Script 웹 앱 주소 (https://script.google.com/macros/s/…/exec)
   surveyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd-6WL5f8umsOroVcU9c3vt-QdvEIUg-5e3qvPCNRskrPgQAw/viewform",      // 만족도 조사 구글 폼 주소
   applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScT2K2nsXnM_E-V6UtjJL3JjZHiR7OKnEzjDud-3S4PUgExSA/viewform",       // 참여 신청 구글 폼 주소
   // ▼ 행사 정보
