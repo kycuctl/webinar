@@ -244,10 +244,10 @@ async function post(o,keep){const r=await fetch(W.api,{method:'POST',body:JSON.s
 function enter(){
   $('gate').hidden=true;$('room').hidden=false;scrollTo(0,0);
   $('me').textContent=`${me.name} 님`;
-  const y=encodeURIComponent(W.youtubeId);
-  const yt=`https://www.youtube.com/live_chat?v=${y}&dark_theme=1`,watch=`https://youtube.com/live/${y}`,small=/Android|iPhone|iPod|iPad/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
+  const y=encodeURIComponent(W.youtubeId),c=encodeURIComponent(W.chatId||W.youtubeId);
+  const yt=`https://www.youtube.com/live_chat?v=${c}&dark_theme=1`,watch=`https://youtube.com/live/${c}`,small=/Android|iPhone|iPod|iPad/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
   $('pop').href=small?watch:yt+'&is_popout=1';if(small)$('pop').textContent='유튜브에서 열기';
-  $('video').innerHTML=PV?`<div class="hold"><b>유튜브 생방송</b><p>게시한 페이지에서는 이 자리에서 바로 재생됩니다</p><a class="btn" href="${watch}" target="_blank" rel="noopener">연결된 영상 열어 보기</a></div>`
+  $('video').innerHTML=PV?`<div class="hold"><b>유튜브 생방송</b><p>게시한 페이지에서는 이 자리에서 바로 재생됩니다</p><a class="btn" href="https://youtu.be/${y}" target="_blank" rel="noopener">연결된 영상 열어 보기</a></div>`
     :`<iframe src="https://www.youtube.com/embed/${y}?autoplay=1&rel=0&playsinline=1" title="웨비나 생방송" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
   /* 유튜브는 휴대전화 웹에서 채팅창 삽입을 지원하지 않아 링크로 대신합니다 */
   $('live').innerHTML=PV||small?`<div class="hold"><p>${small?'휴대전화에서는 유튜브에서 채팅에 참여할 수 있습니다':'게시한 페이지에서는 이 자리에 유튜브 실시간 채팅창이 나옵니다'}</p><a class="btn" href="${small?watch:yt+'&is_popout=1'}" target="_blank" rel="noopener">채팅 열기</a></div>`

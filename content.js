@@ -5,7 +5,8 @@ window.WEBINAR = {
   surveyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd-6WL5f8umsOroVcU9c3vt-QdvEIUg-5e3qvPCNRskrPgQAw/viewform",      // 만족도 조사 구글 폼 주소
   applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScT2K2nsXnM_E-V6UtjJL3JjZHiR7OKnEzjDud-3S4PUgExSA/viewform",       // 참여 신청 구글 폼 주소
   // ▼ 행사 정보
-  youtubeId: "UX90fnu4NF4",
+  youtubeId: "HNQaTbfDnlY",   // 재생할 영상 (지금은 1차 가편집본. 방송 때는 라이브 "UX90fnu4NF4"로)
+  chatId: "UX90fnu4NF4",      // 실시간 채팅을 가져올 라이브 방송
   start: "2027-01-13T14:00:00+09:00",
   end: "2027-01-13T16:00:00+09:00",
   surveyNote: "1월 14일(목) 16:00까지",
